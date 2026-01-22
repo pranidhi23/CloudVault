@@ -1,0 +1,97 @@
+/* BODY */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #121212;   /* Dark black background */
+    color: #ffffff;              /* White text */
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* HEADING */
+h2 {
+    color: #00bfa5;   /* Teal color */
+    font-size: 3em;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 3px #000;
+}
+
+/* FORM CONTAINER */
+form {
+    background-color: #1f1f1f;  /* Darker box for upload */
+    padding: 25px 40px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 0 15px rgba(0, 191, 165, 0.4);
+    margin-bottom: 30px;
+}
+
+/* FILE INPUT */
+input[type="file"] {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #272727;
+    color: #fff;
+    font-size: 1em;
+}
+
+/* UPLOAD BUTTON */
+button {
+    padding: 12px 25px;
+    background-color: #00bfa5;   /* Teal button */
+    color: #121212;              /* Text black */
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #00e6c2;
+    transform: scale(1.05);
+}
+
+/* STORED FILES LIST */
+ul {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    max-width: 600px;
+}
+
+li {
+    background-color: #1f1f1f;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.1em;
+    box-shadow: 0 0 10px rgba(0, 191, 165, 0.2);
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(0, 191, 165, 0.4);
+}
+
+/* DOWNLOAD LINK */
+a {
+    color: #00bfa5;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #00e6c2;
+}
+
